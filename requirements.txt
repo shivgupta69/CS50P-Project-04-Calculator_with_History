@@ -1,0 +1,5 @@
+python >= 3.8
+
+No external libraries are required for this project.
+
+This file simply ensures that the project runs on Python version 3.8 or higher.
